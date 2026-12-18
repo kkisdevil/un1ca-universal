@@ -333,3 +333,11 @@ mkdir -p "$WORK_DIR/system/system/priv-app/SamsungSmartSuggestions"
 cat "$SRC_DIR/unica/mods/paradigm/system/priv-app/SamsungSmartSuggestions/SamsungSmartSuggestions.apk".* >     "$WORK_DIR/system/system/priv-app/SamsungSmartSuggestions/SamsungSmartSuggestions.apk"
 chmod 644 "$WORK_DIR/system/system/priv-app/SamsungSmartSuggestions/SamsungSmartSuggestions.apk"
 LOG_STEP_OUT
+
+# YuZora OS (ROM) branding — display identity only. UN1CA/Arnav credits
+# and licence notices are preserved (CREDITS.md, GPL-3.0).
+LOG_STEP_IN "- YuZora OS branding"
+SET_PROP "system" "ro.yuzora.os.name" "YuZora OS"
+SET_PROP "system" "ro.yuzora.os.base" "UN1CA"
+SET_PROP "system" "ro.yuzora.os.device" "m51"
+LOG_STEP_OUT

@@ -1,6 +1,6 @@
-# UN1CA Universal
+# YuZora OS (ROM) — Universal Porter
 
-Universal UN1CA porter — build One UI ROMs for every Samsung phone, per SoC family, GitHub Actions only.
+YuZora OS is our ROM distribution based on UN1CA (GPL-3.0, credits in CREDITS.md — salvogiangri/UN1CA upstream, Arnav3078/UN1CA-SM7150 for M51). Universal porter — build One UI ROMs for every Samsung phone, per SoC family, GitHub Actions only.
 
 ## Goal
 
@@ -18,7 +18,7 @@ This project aims to make UN1CA available for as many Samsung phones as possible
 - Base UN1CA covers about 15 codenames: A52 / A52s / A53 / A71 / A72 / A73, M52, S20 FE, S21 / S21+ / S21 FE / S21 Ultra, S22 / S22+ / S22 Ultra
 - SM7150 forks add M51 (Galaxy M51)
 - m51 builds exist and are verified: #5, #7 and #8 all built green on
-  GitHub Actions (latest #8, run 45491802857, UN1CA 5.4.0, 10.9 GB).
+  GitHub Actions (latest verified #9, UN1CA 5.4.0 base; Arnav upstream now 5.5.0 (2026-12-08) + seventeen HEAD d9179fc3e (2026-12-18), 10.9 GB).
   None is flashed or tested on a real M51 yet, and all are signed with
   throwaway test keys — no release builds are published yet. A rebuild
   with the blur-flag fix is next.
